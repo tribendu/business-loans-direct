@@ -1,0 +1,275 @@
+/* ============================================================
+   BUSINESS LOANS DIRECT - EDITORIAL AUTHORITY DESIGN SYSTEM
+   ============================================================ */
+
+:root {
+  /* Primary Palette - Deep Authority */
+  --color-navy-900: #0a1628;
+  --color-navy-800: #0f1d33;
+  --color-navy-700: #152642;
+  --color-navy-600: #1e3659;
+  --color-navy-500: #2a4770;
+  
+  /* Accent - Wealth & Success */
+  --color-gold-500: #c9a227;
+  --color-gold-400: #d4b43a;
+  --color-gold-300: #e0c85a;
+  --color-gold-600: #a88720;
+  
+  /* Secondary - Growth & Balance */
+  --color-sage-500: #7d9a78;
+  --color-sage-400: #96b092;
+  --color-sage-300: #b0c6ad;
+  --color-sage-600: #5f7a5b;
+  
+  /* Backgrounds - Warm Sophistication */
+  --color-cream-100: #faf8f5;
+  --color-cream-200: #f5f1eb;
+  --color-cream-300: #ebe5dc;
+  --color-white: #ffffff;
+  
+  /* Neutrals - Refined Grays */
+  --color-gray-900: #1a1a1a;
+  --color-gray-700: #4a4a4a;
+  --color-gray-500: #737373;
+  --color-gray-300: #a3a3a3;
+  --color-gray-100: #e5e5e5;
+  
+  /* Semantic Colors */
+  --color-text-primary: var(--color-navy-900);
+  --color-text-secondary: var(--color-gray-700);
+  --color-text-muted: var(--color-gray-500);
+  --color-text-inverse: var(--color-cream-100);
+  
+  --color-bg-primary: var(--color-cream-100);
+  --color-bg-secondary: var(--color-white);
+  --color-bg-dark: var(--color-navy-900);
+  --color-bg-accent: var(--color-gold-500);
+  
+  --color-border-light: var(--color-cream-300);
+  --color-border-medium: var(--color-gray-300);
+  
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-body: 'Crimson Pro', Georgia, serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+  
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(10, 22, 40, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(10, 22, 40, 0.08);
+  --shadow-lg: 0 10px 15px -3px rgba(10, 22, 40, 0.1);
+  --shadow-xl: 0 20px 25px -5px rgba(10, 22, 40, 0.12);
+  
+  /* Transitions */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Reset & Base */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 100%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  line-height: 1.65;
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-primary);
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--color-text-primary);
+}
+
+h1 { font-size: clamp(3rem, 2rem + 5vw, 6rem); font-weight: 700; }
+h2 { font-size: clamp(2.25rem, 1.8rem + 2.5vw, 4rem); }
+h3 { font-size: clamp(1.875rem, 1.5rem + 2vw, 3rem); }
+
+a {
+  color: var(--color-navy-600);
+  text-decoration: underline;
+  text-decoration-color: var(--color-gold-400);
+}
+
+a:hover {
+  color: var(--color-gold-600);
+}
+
+/* Layout */
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 1rem 2rem;
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 4px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.25s var(--ease-out);
+}
+
+.btn-primary {
+  background-color: var(--color-navy-900);
+  color: var(--color-cream-100);
+  border-color: var(--color-navy-900);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-navy-800);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--color-navy-900);
+  border-color: var(--color-navy-900);
+}
+
+.btn-secondary:hover {
+  background-color: var(--color-navy-900);
+  color: var(--color-cream-100);
+}
+
+.btn-accent {
+  background-color: var(--color-gold-500);
+  color: var(--color-navy-900);
+  border-color: var(--color-gold-500);
+}
+
+.btn-accent:hover {
+  background-color: var(--color-gold-400);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.btn-lg {
+  padding: 1.25rem 2.5rem;
+  font-size: 1.25rem;
+}
+
+/* Cards */
+.card {
+  background: var(--color-white);
+  border-radius: 8px;
+  border: 1px solid var(--color-border-light);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition: transform 0.3s var(--ease-out), box-shadow 0.3s var(--ease-out);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-xl);
+}
+
+/* Sections */
+.section {
+  padding: 6rem 0;
+}
+
+.section-dark {
+  background-color: var(--color-navy-900);
+  color: var(--color-cream-100);
+}
+
+.section-dark h1,
+.section-dark h2,
+.section-dark h3 {
+  color: var(--color-cream-100);
+}
+
+/* Grid & Flex */
+.grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 768px) {
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+  
+  .section {
+    padding: 3rem 0;
+  }
+}
+
+/* Utilities */
+.text-center { text-align: center; }
+.font-bold { font-weight: 700; }
+.uppercase { text-transform: uppercase; letter-spacing: 0.1em; }
+
+/* Animations */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s var(--ease-out) forwards;
+}
+
+.stagger-1 { animation-delay: 0.1s; }
+.stagger-2 { animation-delay: 0.2s; }
+.stagger-3 { animation-delay: 0.3s; }
+
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s var(--ease-out), transform 0.6s var(--ease-out);
+}
+
+.animate-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Selection */
+::selection {
+  background-color: var(--color-gold-300);
+  color: var(--color-navy-900);
+}

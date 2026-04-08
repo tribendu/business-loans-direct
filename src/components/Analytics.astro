@@ -1,0 +1,226 @@
+---
+interface Props {
+  gtmId?: string;
+  ga4Id?: string;
+}
+
+const { gtmId, ga4Id } = Astro.props;
+---
+
+{/* Google Tag Manager - Head */}
+{gtmId && (
+  <script is:inline define:vars={{ gtmId }}>
+    (function(w,d,s,l,i){
+      w[l]=w[l]||[];
+      w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});
+      var f=d.getElementsByTagName(s)[0],
+          j=d.createElement(s),
+          dl=l!='dataLayer'?'&l='+l:'';
+      j.async=true;
+      j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+      f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer', gtmId);
+  </script>
+)}
+
+{/* Google Analytics 4 */}
+{ga4Id && (
+  <>
+    <script async src={`https://www.googletagmanager.com/gtag/js?id=${ga4Id}`}></script>
+    <script is:inline define:vars={{ ga4Id }}>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', ga4Id, {
+        send_page_view: false, // We'll handle this manually
+        custom_map: {
+          'custom_parameter_1': 'phone_location',
+          'custom_parameter_2': 'loan_type',
+          'custom_parameter_3': 'city'
+        }
+      });
+    </script>
+  </>
+)}
+
+{/* Google Tag Manager - Body (noscript) */}
+{gtmId && (
+  <noscript>
+    <iframe 
+      src={`https://www.googletagmanager.com/ns.html?id=${gtmId}`}
+      height="0" 
+      width="0" 
+      style="display:none;visibility:hidden"
+    />
+  </noscript>
+)}
+
+{/* Pay-Per-Call Conversion Tracking Script */}
+<script is:inline>
+  // Phone call tracking for pay-per-call affiliate marketing
+  (function() {
+    // Configuration - Update these with your actual tracking IDs
+    const CONFIG = {
+      // Ringba, Invoca, or other pay-per-call platform
+      ringbaCampaignId: 'YOUR_RINGBA_CAMPAIGN_ID',
+      invocaId: 'YOUR_INVOCA_ID',
+      
+      // Google Ads conversion tracking
+      googleAdsConversionLabel: 'YOUR_CONVERSION_LABEL',
+      
+      // Custom parameters
+      defaultPhone: '(800) 555-1234',
+    };
+
+    // Track phone number clicks
+    function trackPhoneClick(event) {
+      const phoneLink = event.target.closest('a[href^="tel:"]');
+      if (!phoneLink) return;
+
+      const phoneNumber = phoneLink.href.replace('tel:', '');
+      const location = phoneLink.dataset.location || 'unknown';
+      const loanType = document.body.dataset.loanType || 'general';
+      const city = document.body.dataset.city || 'national';
+
+      // Push to data layer for GTM
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: 'phone_call_click',
+        phone_number: phoneNumber,
+        phone_location: location,
+        loan_type: loanType,
+        city: city,
+        timestamp: new Date().toISOString(),
+      });
+
+      // Google Analytics 4 event
+      if (typeof gtag !== 'undefined') {
+        gtag('event', 'phone_call', {
+          phone_number: phoneNumber,
+          phone_location: location,
+          loan_type: loanType,
+          city: city,
+          value: 50, // Estimated lead value for pay-per-call
+          currency: 'USD',
+        });
+      }
+
+      // Pay-per-call platform tracking
+      // Ringba tracking pixel
+      if (CONFIG.ringbaCampaignId !== 'YOUR_RINGBA_CAMPAIGN_ID') {
+        const ringbaImg = new Image();
+        ringbaImg.src = `https://display.ringba.com/pixel?campaignId=${CONFIG.ringbaCampaignId}&callerId=${encodeURIComponent(phoneNumber)}&location=${encodeURIComponent(location)}`;
+      }
+
+      // Console log for debugging
+      console.log('Phone call tracked:', { phoneNumber, location, loanType, city });
+    }
+
+    // Track form submissions
+    function trackFormSubmit(event) {
+      const form = event.target.closest('form');
+      if (!form) return;
+
+      const formType = form.dataset.formType || 'contact';
+      const loanType = document.body.dataset.loanType || 'general';
+
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: 'form_submit',
+        form_type: formType,
+        loan_type: loanType,
+      });
+
+      if (typeof gtag !== 'undefined') {
+        gtag('event', 'form_submission', {
+          form_type: formType,
+          loan_type: loanType,
+        });
+      }
+    }
+
+    // Track page engagement
+    function trackEngagement() {
+      const startTime = Date.now();
+      let maxScrollDepth = 0;
+
+      // Track scroll depth
+      window.addEventListener('scroll', function() {
+        const scrollPercent = Math.round((window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100);
+        if (scrollPercent > maxScrollDepth) {
+          maxScrollDepth = scrollPercent;
+          
+          // Track at 25%, 50%, 75%, 90%
+          if ([25, 50, 75, 90].includes(maxScrollDepth)) {
+            window.dataLayer.push({
+              event: 'scroll_depth',
+              depth: maxScrollDepth,
+            });
+          }
+        }
+      }, { passive: true });
+
+      // Track time on page
+      window.addEventListener('beforeunload', function() {
+        const timeOnPage = Math.round((Date.now() - startTime) / 1000);
+        
+        window.dataLayer.push({
+          event: 'page_exit',
+          time_on_page: timeOnPage,
+          max_scroll_depth: maxScrollDepth,
+        });
+      });
+    }
+
+    // Initialize tracking
+    document.addEventListener('DOMContentLoaded', function() {
+      // Phone click tracking
+      document.addEventListener('click', trackPhoneClick);
+      
+      // Form submission tracking
+      document.addEventListener('submit', trackFormSubmit);
+      
+      // Engagement tracking
+      trackEngagement();
+      
+      // Page view tracking
+      window.dataLayer.push({
+        event: 'page_view',
+        page_title: document.title,
+        page_location: window.location.href,
+        page_path: window.location.pathname,
+      });
+    });
+
+    // Make config available globally for debugging
+    window.BLD_TRACKING = CONFIG;
+  })();
+</script>
+
+{/* Microsoft Clarity for heatmaps and session recording */}
+<script is:inline>
+  (function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "YOUR_CLARITY_ID");
+</script>
+
+{/* Facebook Pixel for retargeting */}
+<script is:inline>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', 'YOUR_FB_PIXEL_ID');
+  fbq('track', 'PageView');
+</script>
+<noscript>
+  <img height="1" width="1" style="display:none" 
+    src={`https://www.facebook.com/tr?id=YOUR_FB_PIXEL_ID&ev=PageView&noscript=1`}
+  />
+</noscript>

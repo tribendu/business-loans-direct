@@ -1,0 +1,200 @@
+---
+interface Props {
+  variant?: 'default' | 'transparent' | 'dark';
+}
+
+const { variant = 'default' } = Astro.props;
+
+const navItems = [
+  { label: 'SBA Loans', href: '/sba-loans/' },
+  { label: 'Business Line of Credit', href: '/business-line-of-credit/' },
+  { label: 'Equipment Financing', href: '/equipment-financing/' },
+  { label: 'Invoice Factoring', href: '/invoice-factoring/' },
+  { label: 'Locations', href: '/locations/', hasDropdown: true },
+];
+
+const locationItems = [
+  { label: 'Houston, TX', href: '/houston/' },
+  { label: 'Dallas, TX', href: '/dallas/' },
+  { label: 'Austin, TX', href: '/austin/' },
+  { label: 'San Antonio, TX', href: '/san-antonio/' },
+  { label: 'View All', href: '/locations/' },
+];
+
+const headerClasses = {
+  default: 'bg-cream-100/95 backdrop-blur-sm border-b border-cream-300',
+  transparent: 'bg-transparent',
+  dark: 'bg-navy-900 border-b border-navy-700',
+}[variant];
+
+const logoClasses = {
+  default: 'text-navy-900',
+  transparent: 'text-cream-100',
+  dark: 'text-cream-100',
+}[variant];
+
+const linkClasses = {
+  default: 'text-navy-700 hover:text-navy-900',
+  transparent: 'text-cream-200 hover:text-cream-100',
+  dark: 'text-cream-300 hover:text-cream-100',
+}[variant];
+
+const phoneClasses = {
+  default: 'btn btn-accent',
+  transparent: 'btn bg-gold-500 text-navy-900 hover:bg-gold-400',
+  dark: 'btn bg-gold-500 text-navy-900 hover:bg-gold-400',
+}[variant];
+---
+
+<header class={`sticky top-0 z-sticky transition-all duration-300 ${headerClasses}`}>
+  <div class="container">
+    <div class="flex items-center justify-between h-20">
+      <!-- Logo -->
+      <a href="/" class={`flex items-center gap-3 ${logoClasses} hover:no-underline group`}>
+        <div class="w-10 h-10 relative">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+            <rect x="2" y="2" width="36" height="36" rx="4" fill="currentColor" class="text-navy-900"/>
+            <path d="M10 28L20 12L30 28H10Z" fill="#c9a227"/>
+            <path d="M14 28L20 18L26 28H14Z" fill="#faf8f5"/>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-display text-xl font-bold tracking-tight">Business Loans</span>
+          <span class="text-xs uppercase tracking-widest text-gold-500 font-semibold -mt-1">Direct</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center gap-8">
+        {navItems.map((item) => (
+          <div class="relative group">
+            <a 
+              href={item.href}
+              class={`text-sm font-medium transition-colors ${linkClasses} hover:no-underline flex items-center gap-1`}
+            >
+              {item.label}
+              {item.hasDropdown && (
+                <svg class="w-4 h-4 transition-transform group-hover:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                </svg>
+              )}
+            </a>
+            
+            <!-- Dropdown -->
+            {item.hasDropdown && (
+              <div class="absolute top-full left-0 pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+                <div class="bg-white rounded-lg shadow-xl border border-cream-300 py-2 min-w-[200px]">
+                  {locationItems.map((loc) => (
+                    <a 
+                      href={loc.href}
+                      class="block px-4 py-2 text-sm text-navy-700 hover:bg-cream-100 hover:text-navy-900 transition-colors"
+                    >
+                      {loc.label}
+                    </a>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+        ))}
+      </nav>
+
+      <!-- CTA & Phone -->
+      <div class="hidden lg:flex items-center gap-6">
+        <a 
+          href="tel:+18005551234" 
+          class={`flex items-center gap-2 ${linkClasses} hover:no-underline text-sm font-medium`}
+          data-location="header"
+        >
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+          </svg>
+          <span class="text-mono">(800) 555-1234</span>
+        </a>
+        <a href="#contact" class={`${phoneClasses} btn-sm`}>
+          Get Started
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button 
+        type="button" 
+        class="lg:hidden p-2 -mr-2"
+        aria-label="Open menu"
+        aria-expanded="false"
+        id="mobile-menu-button"
+      >
+        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="lg:hidden hidden bg-white border-t border-cream-300">
+    <div class="container py-4">
+      <nav class="flex flex-col gap-2">
+        {navItems.map((item) => (
+          <a 
+            href={item.href}
+            class="py-3 px-4 text-navy-700 font-medium hover:bg-cream-100 rounded-lg transition-colors"
+          >
+            {item.label}
+          </a>
+        ))}
+      </nav>
+      <div class="mt-4 pt-4 border-t border-cream-300 flex flex-col gap-4">
+        <a 
+          href="tel:+18005551234" 
+          class="flex items-center justify-center gap-2 py-3 text-navy-700 font-medium"
+          data-location="mobile-header"
+        >
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+          </svg>
+          (800) 555-1234
+        </a>
+        <a href="#contact" class="btn btn-primary w-full justify-center">
+          Get Started
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<script>
+  // Mobile menu toggle
+  const menuButton = document.getElementById('mobile-menu-button');
+  const mobileMenu = document.getElementById('mobile-menu');
+  
+  menuButton?.addEventListener('click', () => {
+    const isExpanded = menuButton.getAttribute('aria-expanded') === 'true';
+    menuButton.setAttribute('aria-expanded', String(!isExpanded));
+    mobileMenu?.classList.toggle('hidden');
+    
+    // Change icon
+    const svg = menuButton.querySelector('svg');
+    if (svg) {
+      svg.innerHTML = isExpanded 
+        ? '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>'
+        : '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>';
+    }
+  });
+
+  // Header scroll effect
+  let lastScroll = 0;
+  const header = document.querySelector('header');
+  
+  window.addEventListener('scroll', () => {
+    const currentScroll = window.pageYOffset;
+    
+    if (currentScroll > 100) {
+      header?.classList.add('shadow-md');
+    } else {
+      header?.classList.remove('shadow-md');
+    }
+    
+    lastScroll = currentScroll;
+  }, { passive: true });
+</script>

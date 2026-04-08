@@ -1,0 +1,127 @@
+business_name,phone,website,address,city,state,zip,loan_types,min_loan,max_loan,states_licensed,specialization
+Wells Fargo,"1-800-869-3557",https://www.wellsfargo.com,420 Montgomery St,San Francisco,CA,94104,SBA 7(a),$500,$5,000,000,All 50 States + DC,Commercial banking, SBA loans, business lending
+East West Bank,"1-626-582-6000",https://www.eastwestbank.com,9550 Flair Dr,El Monte,CA,91731,SBA 7(a),$500,$5,000,000,CA TX NY WA NV MA GA,Commercial banking, entertainment finance, international trade
+Cathay Bank,"1-800-922-8422",https://www.cathaybank.com,777 N Broadway,Los Angeles,CA,90012,SBA 7(a),$500,$5,000,000,CA NY TX WA MA IL NJ NV MD,Chinese-American banking, commercial real estate
+Banc of California,"1-855-351-2265",https://www.bancofcal.com,1124 W 6th St,Los Angeles,CA,90017,SBA 7(a),$500,$5,000,000,CA CO NC NY IL,SBA lending, middle-market business banking
+JPMorgan Chase,"1-212-270-6000",https://www.chase.com,383 Madison Ave,New York,NY,10179,SBA 7(a),$500,$5,000,000,All 50 States + DC,Big 4 bank, commercial lending, credit lines
+Bank of America,"1-800-432-1000",https://www.bankofamerica.com,100 N Tryon St,Charlotte,NC,28255,SBA 7(a),$500,$5,000,000,All 50 States + DC,Big 4 bank, business loans, lines of credit
+Citibank,"1-800-285-3000",https://www.citibank.com,399 Park Ave,New York,NY,10043,SBA 7(a),$500,$5,000,000,All 50 States + DC,Big 4 bank, international business banking
+U.S. Bank,"1-800-872-2657",https://www.usbank.com,425 Walnut St,Cincinnati,OH,45202,SBA 7(a),$500,$5,000,000,All 50 States,SBA lending, commercial real estate, equipment financing
+Pacific Premier Bank,"1-714-431-4000",https://www.ppbi.com,17952 Sky Park Circle,Irvine,CA,92614,SBA 7(a),$500,$5,000,000,CA AZ NV OR WA,Commercial banking, SBA loans, CRE lending
+City National Bank,"1-866-792-4966",https://www.cnb.com,555 S Flower St,Los Angeles,CA,90071,SBA 7(a),$500,$5,000,000,CA NY FL NV,SBA lending, entertainment industry, middle-market
+First Republic Bank (Note: acquired by JPMorgan Chase 2023),"1-415-392-1400",https://www.jpmorganchase.com,111 Pine St,San Francisco,CA,94111,SBA 7(a),$500,$5,000,000,CA NY MA FL TX,Wealth management, business banking (acquired)
+Union Bank (MUFG Union Bank),"1-415-705-7000",https://www.mufgamericas.com,350 California St,San Francisco,CA,94104,SBA 7(a),$500,$5,000,000,CA OR WA NV AZ TX NY,Commercial banking, international trade, SBA loans
+Manufacturers Bank,"1-213-687-8700",https://www.mbanks.com,515 S Figueroa St,Los Angeles,CA,90071,SBA 7(a),$500,$5,000,000,CA TX NY,Japanese-American business banking, commercial lending
+Hanmi Bank,"1-213-382-2200",https://www.hanmi.com,3660 Wilshire Blvd,Los Angeles,CA,90010,SBA 7(a),$500,$5,000,000,CA TX NY VA MD NJ IL GA,Korean-American banking, SBA lending, commercial real estate
+Woori America Bank,"1-213-427-0700",https://www.wooriamerica.com,690 Wilshire Blvd,Los Angeles,CA,90017,SBA 7(a),$500,$5,000,000,CA NY NJ VA TX IL MA,International trade, Korean-American banking, SBA loans
+BBCN Bank (now amalgamated into Hope Bancorp),"1-213-251-3000",https://www.bbcnbank.com,3731 Wilshire Blvd,Los Angeles,CA,90010,SBA 7(a),$500,$5,000,000,CA NY TX NJ VA MD GA,Asian-American banking, SBA lending, international trade
+Wilshire State Bank,"1-213-427-7700",https://www.wilshirestatebank.com,2400 Wilshire Blvd,Los Angeles,CA,90057,SBA 7(a),$500,$5,000,000,CA TX NY IL,Commercial banking, Korean-American, SBA loans
+Shinhan Bank,"1-213-627-4500",https://www.shinhan.com,3435 Wilshire Blvd,Los Angeles,CA,90010,SBA 7(a),$500,$5,000,000,CA NY TX VA NJ IL GA,International banking, Korean-American, commercial lending
+Bank of Hope,"1-213-639-3200",https://www.bankofhope.com,3731 Wilshire Blvd,Los Angeles,CA,90010,SBA 7(a),$500,$5,000,000,CA TX NY NJ VA MD GA,Asian-American banking, SBA 7(a) and 504
+Commonwealth Business Bank,"1-213-427-8800",https://www.cbbank.com,520 S Lafayette Park Pl,Los Angeles,CA,90057,SBA 7(a),$500,$5,000,000,CA,Asian-American banking, international trade, SBA loans
+Pacific Western Bank,"1-858-350-6200",https://www.pacificwesternbank.com,12190 Creek Rd,San Diego,CA,92131,SBA 7(a),$500,$5,000,000,CA TX FL CO,Commercial banking, SBA lending, CRE
+Sanwa Bank California (now part of Toyota Financial Savings Bank),"1-213-489-4100",https://www.toyotafinancial.com,333 S Hope St,Los Angeles,CA,90071,SBA 7(a),$500,$5,000,000,CA TX NY IL,Japanese-American business banking, auto dealer financing
+Far East National Bank,"1-213-627-0228",https://www.fareastnationalbank.com,550 N Heartz Rd,San Diego,CA,92108,SBA 7(a),$500,$5,000,000,CA NY TX VA,International banking, Chinese-American, SBA loans
+First American Bank,"1-847-952-3700",https://www.firstambank.com,2200 E Devon Ave,Des Plaines,IL,60018,SBA 7(a),$500,$5,000,000,IL WI IA MO,Community banking, SBA loans, agricultural lending
+First General Bank,"1-626-300-6000",https://www.firstgeneralbank.com,2000 S California Ave,Monrovia,CA,91016,SBA 7(a),$500,$5,000,000,CA,Asian-American banking, commercial real estate, SBA lending
+GBC International Bank,"1-213-832-5500",https://www.gbcbank.com,500 S Grand Ave,Los Angeles,CA,90071,SBA 7(a),$500,$5,000,000,CA NY WA HI,International banking, export-import financing
+California Bank & Trust,"1-800-894-0300",https://www.calbanktrust.com,1000 Wilshire Blvd,Los Angeles,CA,90017,SBA 7(a),$500,$5,000,000,CA,Community banking, SBA loans, commercial lending
+Montecito Bank & Trust,"1-805-564-6300",https://www.montecitobank.com,1000 State St,Santa Barbara,CA,93101,SBA 7(a),$500,$5,000,000,CA,Community banking, SBA loans, local business lending
+Mechanics Bank,"1-800-797-6324",https://www.mechanicbank.com,1 Civic Center Dr,San Rafael,CA,94913,SBA 7(a),$500,$5,000,000,CA OR WA NV TX NY,Community banking, SBA lending, commercial real estate
+Bank of the Sierra,"1-559-688-3000",https://www.bankofthesierra.com,90 N Daisy St,Porterville,CA,93257,SBA 7(a),$500,$5,000,000,CA,Community banking, SBA loans, agricultural lending
+First Foundation Bank,"1-949-394-3400",https://www.firstfoundationinc.com,200 W Arbor St,San Diego,CA,92103,SBA 7(a),$500,$5,000,000,CA FL TX NY IL AZ,SBA lending, commercial real estate, business banking
+Pacific Alliance Bank,"1-626-688-8800",https://www.pacificalliancebank.com,8845 Warner Ave,Fountain Valley,CA,92708,SBA 7(a),$500,$5,000,000,CA,Asian-American banking, commercial lending, SBA loans
+Center Bank,"1-213-251-3000",https://www.centerbank.com,3731 Wilshire Blvd,Los Angeles,CA,90010,SBA 7(a),$500,$5,000,000,CA NY TX VA,Asian-American banking, international trade
+Open Bank,"1-213-327-8800",https://www.myopenbank.com,1000 Wilshire Blvd,Los Angeles,CA,90017,SBA 7(a),$500,$5,000,000,CA TX NY IL,Asian-American banking, commercial lending
+Legacy Bank,"1-310-533-9200",https://www.legacybank.com,16200 Ventura Blvd,Encino,CA,91436,SBA 7(a),$500,$5,000,000,CA,Community banking, SBA loans, commercial real estate
+First American International Bank,"1-718-961-2700",https://www.faib.com,3923 13th Ave,Brooklyn,NY,11218,SBA 7(a),$500,$5,000,000,NY CA TX NJ IL FL,Chinese-American banking, international trade
+Bank of the Orient,"1-415-775-2888",https://www.bankorient.com,100 Montgomery St,San Francisco,CA,94104,SBA 7(a),$500,$5,000,000,CA HI OR WA,International banking, Chinese-American, export financing
+United Pacific Bank,"1-626-572-3300",https://www.upbbank.com,1911 Nogales St,Rowland Heights,CA,91748,SBA 7(a),$500,$5,000,000,CA,Asian-American banking, international trade
+Mission National Bank,"1-415-647-7777",https://www.missionbank.com,3290 Mt Diablo Blvd,Lafayette,CA,94549,SBA 7(a),$500,$5,000,000,CA,Community banking, SBA loans, non-profit lending
+Premier Business Bank,"1-626-773-8500",https://www.premierbusinessbank.com,888 E Walnut St,Pasadena,CA,91101,SBA 7(a),$500,$5,000,000,CA,Commercial banking, SBA loans, business credit
+Bank of Los Angeles,"1-213-489-1230",https://www.bankofla.com,800 Wilshire Blvd,Los Angeles,CA,90017,SBA 7(a),$500,$5,000,000,CA,Community banking, commercial real estate, SBA lending
+LA National Bank,"1-213-624-8201",https://www.lanb.com,445 S Figueroa St,Los Angeles,CA,90071,SBA 7(a),$500,$5,000,000,CA TX FL NY,Community banking, SBA loans, commercial lending
+Civic Bank of California,"1-213-628-4400",https://www.civicbank.com,3435 Wilshire Blvd,Los Angeles,CA,90010,SBA 7(a),$500,$5,000,000,CA,Asian-American banking, SBA loans
+Pacific Commerce Bank,"1-213-217-8000",https://www.pacificcommercebank.com,520 S Grand Ave,Los Angeles,CA,90071,SBA 7(a),$500,$5,000,000,CA,International banking, export-import, SBA loans
+Venture Bank,"1-562-989-0600",https://www.venturebank.com,1801 Park Pl,Long Beach,CA,90802,SBA 7(a),$500,$5,000,000,CA,Community banking, SBA loans, small business
+Friendly Hills Bank,"1-562-947-1920",https://www.friendlyhillsbank.com,1600 S Azusa Ave,Rowland Heights,CA,91748,SBA 7(a),$500,$5,000,000,CA,Community banking, SBA loans, commercial lending
+Bank of Rio Vista,"1-800-569-1700",https://www.bankorivista.com,400 S California Ave,San Dimas,CA,91733,SBA 7(a),$500,$5,000,000,CA,Community banking, SBA loans, agricultural lending
+First American Bank,"1-602-561-1000",https://www.firstamericanbank.com,1055 W Ritz Dr,Wheeling,IL,60090,SBA 7(a),$500,$5,000,000,IL WI IN AZ TX,Community banking, SBA loans, agricultural
+Sunwest Bank,"1-714-730-5400",https://www.sunwestbank.com,1 Mauchly,Irvine,CA,92618,SBA 7(a),$500,$5,000,000,CA AZ TX OR WA NV,Commercial banking, SBA loans, international trade
+CommerceWest Bank,"1-949-251-4400",https://www.cwbk.com,2121 Park Pl,Newport Beach,CA,92660,SBA 7(a),$500,$5,000,000,CA,Commercial banking, SBA loans, business banking
+Eastern International Bank,"1-213-624-5800",https://www.eib.com,650 W Willington St,Los Angeles,CA,90015,SBA 7(a),$500,$5,000,000,CA NY TX VA GA,Asian-American banking, international trade, SBA loans
+American Plus Bank,"1-626-582-8600",https://www.apbank.com,630 E Los Angeles Ave,Monrovia,CA,91016,SBA 7(a),$500,$5,000,000,CA,Asian-American banking, SBA loans, commercial lending
+New Omni Bank,"1-626-582-6200",https://www.newomnibank.com,9404 E Las Tunas Dr,Temple City,CA,91780,SBA 7(a),$500,$5,000,000,CA NY,Asian-American banking, SBA loans
+Metro Pacific Bank,"1-626-280-5300",https://www.metropacificbank.com,888 Hacienda Dr,La Habra,CA,90631,SBA 7(a),$500,$5,000,000,CA,Community banking, SBA loans, small business lending
+ProAmerica Bank,"1-213-229-8400",https://www.proamericabank.com,1888 Century Park E,Los Angeles,CA,90067,SBA 7(a),$500,$5,000,000,CA TX NY IL,Commercial banking, SBA loans, business credit
+Universal Bank,"1-626-792-2600",https://www.universalbank.com,300 S Lake Ave,Pasadena,CA,91101,SBA 7(a),$500,$5,000,000,CA,Community banking, SBA loans, commercial lending
+Bank of Alameda,"1-510-523-3636",https://www.bankofalameda.com,2130 Central Ave,Alameda,CA,94501,SBA 7(a),$500,$5,000,000,CA,Community banking, SBA loans, commercial real estate
+F and A Federal Credit Union,"1-626-300-0000",https://www.fafcu.org,1640 Paramount Blvd,Monrovia,CA,91016,SBA 7(a),$500,$5,000,000,CA,Credit union, business loans, SBA lending
+First Hawaiian Bank,"1-808-888-8888",https://www.fhb.com,1132 Bishop St,Honolulu,HI,96813,SBA 7(a),$500,$5,000,000,HI CA WA GUAM,Pacific banking, international trade, SBA loans
+Central Pacific Bank,"1-808-544-0500",https://www.cpb.com,818 Fort St,Honolulu,HI,96813,SBA 7(a),$500,$5,000,000,HI CA WA,Pacific banking, SBA loans, commercial lending
+Bank of the Pacific,"1-360-532-9711",https://www.bankofthepacific.com,1000 State St,Hoquiam,WA,98550,SBA 7(a),$500,$5,000,000,WA OR CA,Community banking, SBA loans, agricultural lending
+Capital Source Bank,"1-800-793-1600",https://www.capitalsourcebank.com,5000 Birch St,Newport Beach,CA,92660,SBA 7(a),$500,$5,000,000,CA FL GA IL IN TX MO,Commercial banking, SBA loans, equipment financing
+Frost Bank,"1-800-477-3346",https://www.frostbank.com,100 W Commerce St,San Antonio,TX,78205,SBA 7(a),$500,$5,000,000,TX CA NY CO,Community banking, SBA loans, commercial lending
+Independent Bank,"1-616-527-5820",https://www.independentbank.com,310 W Washington St,St. Johns,MI,48879,SBA 7(a),$500,$5,000,000,MI IA IL WI OH IN,Community banking, SBA loans, agricultural lending
+Sunflower Bank,"1-719-545-9300",https://www.sunflowerbank.com,1206 Eakar Dr,Pueblo,CO,81001,SBA 7(a),$500,$5,000,000,CO TX AZ CA NM MO,Community banking, SBA loans, commercial lending
+Thomaston Savings Bank,"1-860-283-4359",https://www.thomastonsavings.com,203 Main St,Thomaston,CT,06787,SBA 7(a),$500,$5,000,000,CT,Community banking, SBA loans, residential lending
+First Bank of Jacksonville,"1-904-371-4400",https://www.firstbankjax.com,100 N Laura St,Jacksonville,FL,32202,SBA 7(a),$500,$5,000,000,FL GA,SBA loans, community banking, commercial lending
+Seacoast Commerce Bank,"1-619-420-6200",https://www.seacoastbank.com,695 K St,Chula Vista,CA,91910,SBA 7(a),$500,$5,000,000,CA FL,Community banking, SBA loans, commercial real estate
+First Choice Bank,"1-562-735-5000",https://www.firstchoicebank.com,222 N Harbor Blvd,La Habra,CA,90631,SBA 7(a),$500,$5,000,000,CA,Asian-American banking, commercial lending, SBA loans
+Bank of San Diego,"1-619-231-6000",https://www.bankofsandiego.com,225 Broadway,San Diego,CA,92101,SBA 7(a),$500,$5,000,000,CA AZ TX NY,Community banking, SBA loans, commercial lending
+Plaza Bank,"1-949-252-9400",https://www.plazabank.com,18300 Von Karman,Irvine,CA,92612,SBA 7(a),$500,$5,000,000,CA TX NY IL,International banking, commercial lending, SBA loans
+Golden Bank,"1-713-238-2000",https://www.goldenbank.com,1177 West Loop S,Houston,TX,77027,SBA 7(a),$500,$5,000,000,TX CA NY,Chinese-American banking, international trade
+Trustar Bank,"1-713-260-1700",https://www.trustarbank.com,2925 Briar Forest,Houston,TX,77042,SBA 7(a),$500,$5,000,000,TX CA NY,Asian-American banking, international trade
+Omega Business Loans,"1-310-473-4400",https://www.omegalending.com,9720 Wilshire Blvd,Beverly Hills,CA,90212,Alternative lending,Term loans,$10,000,$5,000,000,CA TX NY FL,Business loans, equipment financing, working capital
+Capital Advance Corp,"1-800-500-3040",https://www.capitaladvance.com,5670 Wilshire Blvd,Los Angeles,CA,90036,SBA 7(a),$500,$5,000,000,CA FL TX NY,Business loans, lines of credit, SBA financing
+National Funding,"1-858-925-9600",https://www.nationalfunding.com,9707 W Erickson Pl,San Diego,CA,92126,Alternative lending,Term loans,Merchant cash advances,$5,000,$5,000,000,All 50 States,Small business loans, equipment financing
+Balboa Capital,"1-888-326-5100",https://www.balboacapital.com,18881 Von Karman,Irvine,CA,92612,Alternative lending,Term loans,Equipment financing,$10,000,$5,000,000,All 50 States,Equipment financing, working capital, SBA alternative
+North American Bancard,"1-248-208-5200",https://www.northamericanbancard.com,4000 Town Center,Saginaw,MI,48603,Alternative lending,Merchant cash advances,Business loans,$5,000,$1,000,000,All 50 States,Merchant services, business loans
+Paradise Finance,"1-323-469-2800",https://www.paradisefinancial.com,3355 Lennox Rd,Beverly Hills,CA,90210,Alternative lending,Real estate loans,Business loans,$50,000,$10,000,000,CA NY TX FL,Real estate backed lending, commercial loans
+American General Financial Services,"1-800-723-3000",https://www.americangeneral.com,250 E Travis St,Lafayette,LA,70501,Alternative lending,Personal loans,Business loans,$1,000,$100,000,All 50 States,Consumer and business lending
+Ready Capital,"1-646-500-4500",https://www.readycapital.com,1400 Broadway,New York,NY,10018,SBA 7(a),$500,$5,000,000,All 50 States,SBA 7(a) loans, commercial real estate
+Civic Financial Services,"1-855-524-2842",https://www.civicfinancialservices.com,5670 Wilshire Blvd,Los Angeles,CA,90036,SBA 7(a),$500,$5,000,000,CA TX NY FL GA,Multi-family financing, commercial real estate
+Silver Hill Funding,"1-866-400-9191",https://www.silverhillfunding.com,3350 Peachtree Rd,Atlanta,GA,30326,SBA 7(a),$500,$5,000,000,All 50 States,SBA 7(a), commercial real estate lending
+TMC Origin,"1-310-478-9000",https://www.tmcloans.com,12021 Wilshire Blvd,Los Angeles,CA,90025,SBA 7(a),$500,$5,000,000,CA HI NV TX,SBA lending, commercial real estate
+Moafico Financial Group,"1-310-556-3700",https://www.moafico.com,9465 Wilshire Blvd,Beverly Hills,CA,90212,SBA 7(a),$500,$5,000,000,CA NY TX FL,Business loans, commercial real estate, international trade
+Auctus Fund,"1-855-328-0447",https://www.auctusfund.com,225 Franklin St,Boston,MA,02110,Alternative lending,SBA 7(a),Business loans,$500,$5,000,000,All 50 States,SBA loans, alternative financing
+Borromeo Finance,"1-310-407-3800",https://www.borromeofinance.com,9100 Wilshire Blvd,Beverly Hills,CA,90212,SBA 7(a),$500,$5,000,000,CA TX NY FL,SBA lending, commercial real estate
+Dorchester Capital,"1-310-201-9300",https://www.dorchester-capital.com,9777 Wilshire Blvd,Beverly Hills,CA,90210,SBA 7(a),$500,$5,000,000,CA NY TX FL,SBA 7(a), acquisition financing
+Sterling Business Credit,"1-866-470-0404",https://www.sterlingbusinesscredit.com,4500 Campus Dr,Newport Beach,CA,92660,Alternative lending,Accounts receivable financing,Business loans,$25,000,$10,000,000,All 50 States,Factoring, A/R financing, business loans
+Golden Pacific Bank,"1-916-563-6300",https://www.goldenpacificbank.com,1720 Capitol Ave,Sacramento,CA,95811,SBA 7(a),$500,$5,000,000,CA,Community banking, SBA loans, agricultural lending
+Liberty Bank,"1-510-746-2600",https://www.libertybank.com,1111 Broadway,Oakland,CA,94607,SBA 7(a),$500,$5,000,000,CA OR WA,Community banking, SBA loans, minority lending
+Mabey Financial,"1-800-950-1360",https://www.mabey.com,1000 Palm St,West Palm Beach,FL,33401,SBA 7(a),$500,$5,000,000,All 50 States,SBA loans, government contracting financing
+Olympia Financial,"1-360-352-5961",https://www.olympiafinancial.com,1615 Southeast 4th Ave,Olympia,WA,98501,SBA 7(a),$500,$5,000,000,WA OR CA,Community banking, SBA loans, commercial lending
+Pacific National Bank,"1-305-539-2800",https://www.pacificnationalbank.com,4000 Ponce de Leon,Coral Gables,FL,33146,SBA 7(a),$500,$5,000,000,FL CA NY TX,International banking, SBA loans, commercial lending
+Quantum Capital,"1-310-315-5500",https://www.quantumcommercial.com,1901 Ave of the Stars,Los Angeles,CA,90067,SBA 7(a),$500,$5,000,000,CA TX NY FL,SBA loans, commercial real estate, bridge loans
+Red Mountain Financial,"1-480-596-9400",https://www.redmountainfinancial.com,16400 N Pima Rd,Scottsdale,AZ,85260,SBA 7(a),$500,$5,000,000,AZ CA TX NV,SBA loans, commercial real estate, business loans
+Summit Financial Group,"1-304-530-0000",https://www.summit.com,300 N Main St,Moorefield,WV,26836,SBA 7(a),$500,$5,000,000,WV VA MD PA KY OH,SBA lending, commercial banking, community development
+VCC Bank,"1-310-478-7800",https://www.vccbank.com,1100 Wilshire Blvd,Santa Monica,CA,90401,SBA 7(a),$500,$5,000,000,CA,Community banking, SBA loans, non-profit lending
+West Coast Capital,"1-949-252-1100",https://www.westcoastcapital.com,1920 Main St,Irvine,CA,92614,SBA 7(a),$500,$5,000,000,CA AZ NV TX,Commercial lending, SBA loans, real estate
+Yadkin Bank,"1-336-818-5100",https://www.yadkinbank.com,101 S Stratford Rd,Winston-Salem,NC,27104,SBA 7(a),$500,$5,000,000,NC VA SC TN,SBA loans, community banking, commercial lending
+Zenith American Solutions,"1-800-350-0454",https://www.zenith-american.com,1600 Broadway,New York,NY,10019,SBA 7(a),$500,$5,000,000,All 50 States,SBA loans, business consulting, financing
+First American Equipment Finance,"1-585-340-3000",https://www.faef.com,255 Wood St,Middletown,PA,19057,SBA 7(a),$500,$5,000,000,All 50 States,Equipment financing, SBA loans, technology leasing
+Fidelity Bank,"1-800-580-6789",https://www.fidelitybank.com,100 E Washington St,Wichita,KS,67202,SBA 7(a),$500,$5,000,000,KS OK MO IL TX,SBA lending, commercial banking, agricultural
+Live Oak Banking Company,"1-910-332-2200",https://www.liveoakbank.com,1741 Tiburon Dr,Wilmington,NC,28403,SBA 7(a),$500,$5,000,000,All 50 States,SBA lending, franchise financing, commercial real estate
+Hancock Whitney,"1-800-522-6543",https://www.hancockwhitney.com,2510 14th St,Gulfport,MS,39501,SBA 7(a),$500,$5,000,000,MS LA TX AL FL GA,SBA loans, commercial banking, international trade
+Byline Bank,"1-773-244-7000",https://www.bylinebank.com,180 N LaSalle St,Chicago,IL,60601,SBA 7(a),$500,$5,000,000,IL WI IN TX CA NY,SBA loans, community banking, commercial lending
+Capital Bank,"1-615-743-3000",https://www.capitalbank-us.com,1 Burton Hills Blvd,Nashville,TN,37215,SBA 7(a),$500,$5,000,000,TN NC SC VA GA AL,SBA loans, commercial banking, real estate lending
+Ocean Bank,"1-305-442-2700",https://www.oceanbank.com,1001 Brickell Bay Dr,Miami,FL,33131,SBA 7(a),$500,$5,000,000,FL CA NY TX,Community banking, SBA loans, commercial real estate
+Republic Bank,"1-502-584-3600",https://www.republicbank.com,602 Main St,Louisville,KY,40202,SBA 7(a),$500,$5,000,000,KY IN OH TN VA GA,SBA loans, community banking, commercial lending
+The Bancorp Bank,"1-866-295-2955",https://www.thebancorpbank.com,409 Silverside Rd,Wilmington,DE,19809,SBA 7(a),$500,$5,000,000,All 50 States,SBA loans, commercial lending, specialty finance
+Town Square Bank,"1-859-269-2200",https://www.townsquarebank.com,2230appiness Rd,Lexington,KY,40509,SBA 7(a),$500,$5,000,000,KY OH WV VA TN,SBA loans, community banking, agricultural
+Waterfield Bank,"1-301-312-6100",https://www.waterfieldbank.com,4520 East West Hwy,Bethesda,MD,20814,SBA 7(a),$500,$5,000,000,MD DC VA PA,SBA loans, commercial banking, real estate
+Cedar Rapids Bank & Trust,"1-319-366-0511",https://www.crbt.com,500 1st Ave NE,Cedar Rapids,IA,52401,SBA 7(a),$500,$5,000,000,IA IL WI MN,SBA loans, community banking, commercial lending
+FirstBank,"1-303-232-2000",https://www.firstbank.com,12345 W Colfax Ave,Denver,CO,80401,SBA 7(a),$500,$5,000,000,CO CA AZ TX FL,SBA loans, commercial banking, agricultural lending
+Bank of Texas,"1-713-407-6000",https://www.bankoftexas.com,5950 Sherry Ln,Dallas,TX,75225,SBA 7(a),$500,$5,000,000,TX OK NM CO CA,SBA loans, commercial banking, energy lending
+Pacific Western Bank (Banc of California merged),"1-858-350-6200",https://www.pacificwesternbank.com,12190 Creek Rd,San Diego,CA,92131,SBA 7(a),$500,$5,000,000,CA TX FL CO,SBA loans, commercial banking (merged into Banc of CA)
+Flagstar Bank,"1-248-403-5000",https://www.flagstar.com,5151 Corporate Dr,Troy,MI,48098,SBA 7(a),$500,$5,000,000,MI IN FL GA CA TX NY,SBA loans, commercial banking, mortgage lending
+BancInsure,"1-800-622-6467",https://www.bancinsure.com,111 E 3rd St,Oklahoma City,OK,73104,SBA 7(a),$500,$5,000,000,OK KS MO AR TX NM,SBA loans, community banking, insurance
+Atlantic Union Bank,"1-804-633-5031",https://www.atlanticunionbank.com,100 Main St,Richmond,VA,23219,SBA 7(a),$500,$5,000,000,VA MD DC NC TN,SBA loans, commercial banking, wealth management
+First Horizon Bank,"1-800-487-4872",https://www.firsthorizon.com,165 Madison Ave,Memphis,TN,38103,SBA 7(a),$500,$5,000,000,TN MS AR TX GA LA,SBA loans, commercial banking, real estate lending
+Prosperity Bank,"1-800-531-1400",https://www.prosperitybank.us,4295 San Felipe St,Houston,TX,77027,SBA 7(a),$500,$5,000,000,TX OK KS GA FL CA,SBA loans, community banking, commercial lending
+SouthState Bank,"1-800-277-2175",https://www.southstatebank.com,400 S Palmetto St,Winter Haven,FL,33880,SBA 7(a),$500,$5,000,000,FL GA AL NC SC VA,SBA loans, community banking, agricultural lending
+Synovus Bank,"1-706-649-4900",https://www.synovus.com,1111 Bay Ave,Columbus,GA,31901,SBA 7(a),$500,$5,000,000,GA AL FL SC TN TX,SBA loans, commercial banking, specialty lending
+United Community Bank,"1-706-781-2265",https://www.ucbi.com,2 Henderson St,Blairsville,GA,30512,SBA 7(a),$500,$5,000,000,GA SC NC TN AL FL MI,SBA loans, community banking, commercial lending
+Valley Bank,"1-973-942-1111",https://www.valleybank.com,2445 Morris Ave,Union,NJ,07083,SBA 7(a),$500,$5,000,000,NJ NY FL CA TX,SBA loans, commercial banking, real estate lending
+Wintrust Bank,"1-847-247-6900",https://www.wintrust.com,9700 W Bryn Mawr,Rosemont,IL,60018,SBA 7(a),$500,$5,000,000,IL WI IN MI TX FL,SBA loans, community banking, commercial real estate

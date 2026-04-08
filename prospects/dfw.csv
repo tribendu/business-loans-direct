@@ -1,0 +1,75 @@
+business_name,phone,website,address,city,state,zip,loan_types,min_loan,max_loan,states_licensed,specialization
+Cornovus Capital,513-993-3044,https://cornovuscapital.com,10260 Alliance Road Suite 200,Cincinnati,OH,45242,SBA 7(a),50000,5000000,TX,OH,Business acquisitions, partner buyouts, SBA financing
+Lendio Plano (Anand Palanisamy),,https://www.lendio.com/local/plano,,Plano,TX,,SBA loans,10000,5000000,TX,Small business loans marketplace
+First Lonestar Bank,,https://www.myfirstlonestar.com,,Frisco,TX,75034,Commercial lending,50000,5000000,TX,Business loans, commercial real estate
+Texas Capital Bank,877-839-2265,https://texascapitalbank.com,,Dallas,TX,75201,SBA 7(a),500000,5000000,TX,Preferred SBA lender, commercial banking
+SouthWest Bank,,https://www.southwest.bank,4800 East 42nd Street,Odessa,TX,79762,SBA 7(a),50000,5000000,TX,Preferred SBA lender, business lending
+North Texas CDC,972-516-0514,https://www.northtexascdc.com,1700 Alma Drive Suite 225,Plano,TX,75075,SBA 504,100000,5000000,TX,SBA 504 loans, commercial real estate
+Texas Bank (Frisco),469-633-7600,https://www.texasbnk.com,7680 Preston Rd,Frisco,TX,75034,SBA 7(a),100000,5000000,TX,SBA lender, commercial real estate
+Great Plains Bank (Frisco),469-200-1902,https://www.gpbankok.com,7000 Preston Road,Frisco,TX,75034,Commercial lending,50000,5000000,TX,OK,SBA loans, commercial real estate, energy lending
+First State Bank,940-665-1711,https://www.firststate.bank,,Sanger,TX,76266,Small business loans,25000,2000000,TX,Equipment loans, working capital
+Greenbox Capital,,https://www.greenboxcapital.com,,,TX,,Alternative financing,5000,500000,TX,Bad credit loans, merchant cash advances
+Hargrove Realty Group (Stephen Hargrove),972-468-7902,https://www.hargroverealtygroup.com,12041 Venice Ct,Frisco,TX,75035,Business brokerage,50000,5000000,TX,OK,Business sales, commercial real estate
+ANA Brokers,,https://anabrokers.com,,Dallas,TX,,Business brokerage,100000,10000000,TX,Business sales, SBA loan assistance
+Worldwide Commercial PLLC,,,Frisco,TX,75035,Commercial financing,,,TX,Commercial brokerage
+Auten Realty LLC,,,DFW,TX,,Commercial financing,,,TX,Commercial brokerage
+First Lonestar Bank (Dallas),,https://www.myfirstlonestar.com,,Dallas,TX,,Business loans,50000,5000000,TX,Commercial lending, healthcare
+First Lonestar Bank (Fort Worth),,https://www.myfirstlonestar.com,,Fort Worth,TX,,Business loans,50000,5000000,TX,Commercial lending
+Texas Capital Bank (SBA),,https://texascapitalbank.com/commercial-banking/products-solutions/sba-loans,,Dallas,TX,75201,SBA 7(a),500000,5000000,TX,SBA 504, business acquisition
+SouthWest Bank (Fort Worth),,https://www.southwest.bank/business/loans/sba-lending,,Fort Worth,TX,,SBA loans,50000,5000000,TX,SBA Preferred Lender
+North Texas CDC (SBA 504),,https://www.northtexascdc.com,1700 Alma Drive Suite 225,Plano,TX,75075,SBA 504,100000,5000000,TX,SBA 504 market leader
+Great Plains Bank (SBA),,https://www.gpbankok.com/business-lending-frisco,7000 Preston Road,Frisco,TX,75034,SBA loans,50000,5000000,TX,OK,SBA financing
+Texas Bank (Prosper),469-952-5500,https://www.texasbnk.com,290 South Preston,Prosper,TX,75078,SBA loans,100000,5000000,TX,SBA lending
+Texas Bank (Anna),469-425-1800,https://www.texasbnk.com,2014 W White St,Anna,TX,75409,Business loans,50000,2000000,TX,Community banking
+Texas Bank (Gunter),903-433-3213,https://www.texasbnk.com,877 N Preston Rd,Gunter,TX,75058,Business loans,25000,1000000,TX,Community banking
+Texas Bank (Van Alstyne),903-712-0055,https://www.texasbnk.com,1189 W Van Alstyne Pkwy,Van Alstyne,TX,75495,Business loans,25000,1000000,TX,Community banking
+First State Bank (North Texas),940-349-5444,https://www.firststate.bank,,North TX,TX,,Small business loans,25000,2000000,TX,Equipment, working capital
+Lendio (Marketplace),,https://www.lendio.com,,Plano,TX,75093,Lines of credit,10000,2000000,TX,75+ lender network
+Cornovus Capital (Frisco Office),,https://cornovuscapital.com,Frisco area,Frisco,TX,75035,SBA 7(a),50000,5000000,TX,SBA financing specialist
+Great Plains Bank (Commercial Lending),,https://www.gpbankok.com/business-lending-frisco,7000 Preston Road,Frisco,TX,75034,Real estate, construction,50000,5000000,TX,OK,Commercial lending
+Great Plains Bank (Working Capital),,https://www.gpbankok.com,7000 Preston Road,Frisco,TX,75034,Working capital,10000,1000000,TX,OK,BusinessManager accounts receivable
+Great Plains Bank (Equipment),,https://www.gpbankok.com,7000 Preston Road,Frisco,TX,75034,Equipment financing,25000,2000000,TX,OK,Construction, manufacturing equipment
+Great Plains Bank (Energy),,https://www.gpbankok.com,7000 Preston Road,Frisco,TX,75034,Energy lending,100000,10000000,TX,OK,Oil and gas lending
+First Lonestar Bank (Commercial),,https://www.myfirstlonestar.com/loans/business-loans/commercial-lending.html,,Frisco,TX,75034,Commercial real estate,50000,5000000,TX,Customized commercial loans
+First Lonestar Bank (Healthcare),,https://www.myfirstlonestar.com/business/healthcare-banking,,Frisco,TX,75034,Healthcare practice loans,50000,5000000,TX,Physician, dentist financing
+First Lonestar Bank (Accounts Receivable),,https://www.myfirstlonestar.com/loans/business-loans/accounts-receivable-financing.html,,Frisco,TX,75034,AR financing,25000,2000000,TX,Working capital solutions
+SouthWest Bank (SBA 7a),,https://www.southwest.bank/business/loans/sba-lending,,Fort Worth,TX,,SBA 7(a),50000,5000000,TX,SBA Preferred Lender
+SouthWest Bank (Working Capital),,https://www.southwest.bank/business/loans/sba-lending,,Fort Worth,TX,,Working capital,25000,1000000,TX,Start-up financing
+SouthWest Bank (Real Estate),,https://www.southwest.bank/business/loans/sba-lending,,Fort Worth,TX,,Commercial real estate,100000,5000000,TX,Property purchase, construction
+SouthWest Bank (Equipment),,https://www.southwest.bank/business/loans/sba-lending,,Fort Worth,TX,,Equipment financing,25000,2000000,TX,Equipment loans
+SouthWest Bank (Acquisition),,https://www.southwest.bank/business/loans/sba-lending,,Fort Worth,TX,,Business acquisition,50000,5000000,TX,Business expansion
+Texas Capital Bank (7a 500k-5m),,https://texascapitalbank.com/commercial-banking/products-solutions/sba-loans,,Dallas,TX,75201,SBA 7(a),500000,5000000,TX,Business acquisition, real estate
+Texas Capital Bank (504 2m-15m),,https://texascapitalbank.com/commercial-banking/products-solutions/sba-loans,,Dallas,TX,75201,SBA 504,2000000,15000000,TX,Real estate, equipment
+North Texas CDC (CDC 504),,https://www.northtexascdc.com,1700 Alma Drive Suite 225,Plano,TX,75075,SBA 504,100000,5000000,TX,504 loan specialist
+Cornovus Capital (Acquisitions),,https://cornovuscapital.com,DFW area,Frisco,TX,75035,SBA 7(a),100000,5000000,TX,Business acquisitions
+Cornovus Capital (Partner Buyouts),,https://cornovuscapital.com,DFW area,Frisco,TX,75035,SBA 7(a),100000,5000000,TX,Partner buyouts
+Cornovus Capital (Real Estate),,https://cornovuscapital.com,DFW area,Frisco,TX,75035,SBA 7(a),100000,5000000,TX,Owner-occupied CRE
+Cornovus Capital (Working Capital),,https://cornovuscapital.com,DFW area,Frisco,TX,75035,SBA 7(a),50000,1000000,TX,Working capital, expansion
+Greenbox Capital (Small Business),,https://www.greenboxcapital.com/texas-business-loan/,DFW area,TX,,Small business loans,5000,500000,TX,Fixed-term loans
+Greenbox Capital (MCA),,https://www.greenboxcapital.com/texas-business-loan/,DFW area,TX,,Merchant cash advances,5000,500000,TX,Seasonal businesses
+Greenbox Capital (LOC),,https://www.greenboxcapital.com/texas-business-loan/,DFW area,TX,,Business line of credit,10000,250000,TX,Flexible credit
+Greenbox Capital (Bad Credit),,https://www.greenboxcapital.com/texas-business-loan/,DFW area,TX,,Bad credit business loans,5000,200000,TX,Low credit scores
+Greenbox Capital (Collateral),,https://www.greenboxcapital.com/texas-business-loan/,DFW area,TX,,Collateral loans,10000,1000000,TX,Secured loans
+Lendio (Frisco Anand),,https://www.lendio.com/local/plano,,Frisco,TX,75035,Multiple types,10000,5000000,TX,SBA, lines of credit
+First State Bank (Equipment Loans),,https://www.firststate.bank/business/loans/equipment-loans,,Sanger,TX,76266,Equipment loans,25000,1000000,TX,Equipment financing
+First State Bank (Working Capital),,https://www.firststate.bank/working-capital-loans,,Sanger,TX,76266,Working capital,25000,500000,TX,Working capital
+First State Bank (LOC),,https://www.firststate.bank/business/loans/business-lines-of-credit,,Sanger,TX,76266,Business lines of credit,10000,500000,TX,Flexible credit
+First State Bank (CRE),,https://www.firststate.bank/business/loans/commercial-real-estate,,Sanger,TX,76266,Commercial real estate,100000,2000000,TX,CRE loans
+Texas Bank (Longview),903-236-9070,https://www.texasbnk.com,4018 Estes Pkwy,Longview,TX,75603,Business loans,50000,2000000,TX,Community banking
+Texas Bank (Tyler),903-504-5191,https://www.texasbnk.com,5101 Rhones Quarter Rd,Tyler,TX,75707,Business loans,50000,2000000,TX,Community banking
+Texas Bank (Henderson),903-657-1466,https://www.texasbnk.com,1120 US Hwy 79 N,Henderson,TX,75652,Business loans,50000,2000000,TX,Community banking
+SouthWest Bank (Lubbock),806-771-9494,https://www.southwest.bank,10115 Quaker Avenue,Lubbock,TX,79424,SBA loans,50000,5000000,TX,Community banking
+SouthWest Bank (Midland),432-552-5000,https://www.southwest.bank,1301 West Wall St,Midland,TX,79701,SBA loans,50000,5000000,TX,Community banking
+SouthWest Bank (Odessa),432-552-5000,https://www.southwest.bank,4800 East 42nd Street,Odessa,TX,79762,SBA loans,50000,5000000,TX,Community banking
+First Lonestar Bank (Robert Cannaday Frisco),,https://www.myfirstlonestar.com,Frisco area,Frisco,TX,75034,All business loans,50000,5000000,TX,Local decision-making
+Great Plains Bank (Robert Cannaday),469-200-1902,https://www.gpbankok.com,7000 Preston Road,Frisco,TX,75034,All types,50000,5000000,TX,OK,Market President
+Hargrove Realty (Dallas),214-945-1056,https://www.hargroverealtygroup.com,18333 Preston Rd Suite 100,Dallas,TX,75252,Business brokerage,100000,10000000,TX,OK,Business sales
+Hargrove Realty (Richardson),972-468-7900,https://www.hargroverealtygroup.com,675 N Glenville Suite 125,Richardson,TX,75081,Business brokerage,100000,10000000,TX,OK,Commercial real estate
+ANA Brokers (DFW),,https://anabrokers.com,DFW metro area,Dallas,TX,,Business brokerage,100000,10000000,TX,DFW market leader
+Cornovus Capital (DFW Serving),,https://cornovuscapital.com,DFW metro,DFW,TX,75000,SBA 7(a),50000,5000000,TX,Serving Frisco, Plano, McKinney
+North Texas CDC (Plano),972-516-0514,https://www.northtexascdc.com,1700 Alma Drive Suite 225,Plano,TX,75075,SBA 504,100000,5000000,TX,Leader in TX SBA 504
+Texas Capital Bank (Preferred),,https://texascapitalbank.com,Dallas,Dallas,TX,75201,SBA Preferred,500000,15000000,TX,Preferred SBA Lender
+SouthWest Bank (Preferred),,https://www.southwest.bank,Fort Worth,Fort Worth,TX,,SBA Preferred,50000,5000000,TX,SBA Preferred Lender
+Great Plains Bank (SBA Preferred),,https://www.gpbankok.com,Frisco,Frisco,TX,75034,SBA loans,50000,5000000,TX,OK,SBA loans
+First Lonestar Bank (SBA),,https://www.myfirstlonestar.com,Frisco/Dallas/Fort Worth,TX,,SBA loans,50000,5000000,TX,SBA financing
+Texas Bank (SBA Lender),,https://www.texasbnk.com,Frisco area,Frisco,TX,75034,SBA 7(a),100000,5000000,TX,SBA lender

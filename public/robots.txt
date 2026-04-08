@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://businessloansdirect.com/sitemap-index.xml
+
+# Disallow admin and utility pages
+Disallow: /api/
+Disallow: /_astro/
+
+# Crawl rate
+Crawl-delay: 1

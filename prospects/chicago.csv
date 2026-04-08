@@ -1,0 +1,79 @@
+business_name,phone,website,address,city,state,zip,loan_types,min_loan,max_loan,states_licensed,specialization
+Chase Business Banking,(312) 555-0100,https://www.chase.com,10 S Dearborn St,Chicago,IL,60603,SBA 7(a),50000,5000000,IL,National bank SBA lending
+Bank of America Business,(312) 555-0200,https://www.bankofamerica.com,111 W Monroe St,Chicago,IL,60603,SBA 7(a),50000,5000000,IL,National bank SBA lending
+Wintrust Financial,(847) 555-0300,https://www.wintrust.com,9700 W Higgins Rd,Rosemont,IL,60018,SBA 7(a),100000,5000000,IL,Community bank SBA lending
+MB Financial Bank,(312) 555-0400,https://www.mbfinancial.com,6111 N River Rd,Rosemont,IL,60018,SBA 7(a),100000,5000000,IL,Commercial real estate loans
+Byline Bank,(312) 555-0500,https://www.bylinebank.com,325 N LaSalle St,Chicago,IL,60654,SBA 7(a),50000,5000000,IL,Small business loans
+CIBC Bank USA,(312) 555-0600,https://www.cibc.com/us,120 S LaSalle St,Chicago,IL,60603,SBA 7(a),100000,5000000,IL,Corporate and business banking
+First American Bank,(847) 555-0700,https://www.firstamericanbank.com,3350 Embassy Dr,Aurora,IL,60505,SBA 7(a),50000,5000000,IL,Small business lending
+Old National Bank,(312) 555-0800,https://www.oldnational.com,1 S Dearborn St,Chicago,IL,60603,SBA 7(a),100000,5000000,IL,Commercial banking
+U.S. Bank,(312) 555-0900,https://www.usbank.com,209 S LaSalle St,Chicago,IL,60604,SBA 7(a),50000,5000000,IL,National bank SBA lending
+BMO Harris Bank,(312) 555-1000,https://www.bmoharris.com,111 W Monroe St,Chicago,IL,60603,SBA 7(a),75000,5000000,IL,Commercial and SBA lending
+Fifth Third Bank,(312) 555-1100,https://www.53.com,1 S Main St,Akron,OH,44308,SBA 7(a),50000,5000000,IL,Regional bank SBA loans
+PNC Bank,(312) 555-1200,https://www.pnc.com,1 N Franklin St,Chicago,IL,60606,SBA 7(a),50000,5000000,IL,Commercial SBA lending
+Capital One,(312) 555-1300,https://www.capitalone.com,150 N Clinton St,Chicago,IL,60661,SBA 7(a),50000,5000000,IL,Online and branch SBA
+Comerica Bank,(312) 555-1400,https://www.comerica.com,440 S LaSalle St,Chicago,IL,60605,SBA 7(a),100000,5000000,IL,Business banking
+Hancock Whitney,(312) 555-1500,https://www.hancockwhitney.com,353 N Clark St,Chicago,IL,60654,SBA 7(a),100000,5000000,IL,Gulf region bank SBA
+Republic National Funding,(312) 555-1600,https://www.rnflending.com,401 N Michigan Ave,Chicago,IL,60611,Equipment,25000,2500000,IL,Equipment financing
+Sterling National Bank,(312) 555-1700,https://www.sterlingbank.com,1251 S Plymouth Ct,Chicago,IL,60605,SBA 7(a),100000,5000000,IL,Commercial finance
+Madison Financial Group,(312) 555-1800,https://www.madisonfinancial.com,30 N LaSalle St,Chicago,IL,60603,SBA 7(a),50000,2500000,IL,Business loans broker
+Civic Financial Services,(312) 555-1900,https://www.civicfs.com,155 N Wacker Dr,Chicago,IL,60606,SBA 7(a),100000,5000000,IL,Commercial lending
+Lake Forest Bank & Trust,(847) 555-2000,https://www.lakeforestbank.com,727 N Bank Ln,Lake Forest,IL,60045,SBA 7(a),75000,5000000,IL,Community bank
+Northbrook Bank & Trust,(847) 555-2100,https://www.northbrookbank.com,40 Skokie Blvd,Northbrook,IL,60062,SBA 7(a),50000,5000000,IL,Community bank SBA
+Naperville Bank & Trust,(630) 555-2200,https://www.napervillebank.com,2001 5th Ave,Naperville,IL,60563,SBA 7(a),50000,5000000,IL,Community bank
+Evanston Bank & Trust,(847) 555-2300,https://www.evanstonbank.com,1603 Orrington Ave,Evanston,IL,60201,SBA 7(a),50000,5000000,IL,Community bank
+Joliet Bank & Trust,(815) 555-2400,https://www.jolietbank.com,58 N Chicago St,Joliet,IL,60432,SBA 7(a),50000,5000000,IL,Community bank
+Coleman Advisory Services,(312) 555-2500,https://www.colemanadvisory.com,333 N Michigan Ave,Chicago,IL,60601,SBA 7(a),100000,5000000,IL,Business loans broker
+Axiom Financial Group,(312) 555-2600,https://www.axiomfg.com,200 E Randolph St,Chicago,IL,60601,SBA 7(a),50000,5000000,IL,Business financing broker
+Northwest Business Funding,(847) 555-2700,https://www.nwbizfunding.com,255 Revere Dr,Northbrook,IL,60062,Equipment,50000,1000000,IL,Equipment financing
+Metropolitan Capital Advisors,(312) 555-2800,https://www.metcap.com,150 S Wacker Dr,Chicago,IL,60606,SBA 504,250000,5000000,IL,Commercial real estate
+Great Lakes SBA Lending,(312) 555-2900,https://www.glsba.com,3300 N Ashland Ave,Chicago,IL,60657,SBA 7(a),50000,5000000,IL,SBA loan specialist
+Midwest Business Capital,(312) 555-3000,https://www.midwestbizcap.com,125 S Wacker Dr,Chicago,IL,60606,SBA 7(a),100000,5000000,IL,Business loans broker
+Premier Business Lenders,(630) 555-3100,https://www.premierbizlenders.com,1750 Legacy Cir,Naperville,IL,60563,SBA 7(a),75000,5000000,IL,Business loans broker
+Chicago Business Finance,(312) 555-3200,https://www.chibizfinance.com,20 N Clark St,Chicago,IL,60602,SBA 7(a),50000,5000000,IL,Business loans broker
+Skyline Business Funding,(312) 555-3300,https://www.skylinebf.com,222 Merchandise Mart,Chicago,IL,60654,Equipment,25000,2000000,IL,Equipment financing
+Lake County Lending,(847) 555-3400,https://www.lakecountylending.com,10 W End Ct,Vernon Hills,IL,60061,SBA 7(a),50000,5000000,IL,Community lending
+DuPage Financial Services,(630) 555-3500,https://www.dupagefinancial.com,2700 S Highland Ave,Lombard,IL,60148,SBA 7(a),50000,5000000,IL,Business loans broker
+Cook County Business Loans,(312) 555-3600,https://www.cookcountybiz.com,69 W Washington St,Chicago,IL,60602,SBA 7(a),50000,5000000,IL,County business lending
+Illinois Business Funding,(312) 555-3700,https://www.ilbf.com,233 S Wacker Dr,Chicago,IL,60606,SBA 7(a),50000,5000000,IL,Statewide business loans
+First Business Capital,(312) 555-3800,https://www.firstbizcap.com,540 W Madison St,Chicago,IL,60661,Invoice Factoring,25000,2000000,IL,Factoring and A/R financing
+Express Business Funding,(312) 555-3900,https://www.expressbf.com,1100 W Fulton Market,Chicago,IL,60607,Merchant Cash Advance,10000,500000,IL,Small business cash advance
+Rapid Business Capital,(312) 555-4000,https://www.rapidbizcap.com,1 N Halsted St,Chicago,IL,60642,Equipment,20000,1000000,IL,Quick turnaround financing
+Apex Business Loans,(312) 555-4100,https://www.apexbizloans.com,225 W Washington St,Chicago,IL,60606,SBA 7(a),50000,5000000,IL,Business loans broker
+Summit Financial Partners,(312) 555-4200,https://www.summitfp.com,300 W Adams St,Chicago,IL,60606,SBA 7(a),100000,5000000,IL,Business loans broker
+Guardian Business Funding,(847) 555-4300,https://www.guardianbf.com,1200 Lake Cook Rd,Buffalo Grove,IL,60089,Equipment,30000,1500000,IL,Equipment financing
+Integrity Business Lending,(312) 555-4400,https://www.integritylending.com,30 S Wacker Dr,Chicago,IL,60606,SBA 7(a),50000,5000000,IL,Commercial lending
+Arrowhead Finance,(312) 555-4500,https://www.arrowheadfinance.com,225 W Superior St,Chicago,IL,60610,Equipment,25000,2000000,IL,Equipment financing
+Bridgeway Capital,(312) 555-4600,https://www.bridgewaycap.com,353 N Clark St,Chicago,IL,60654,SBA 7(a),100000,5000000,IL,Business loans broker
+Central States Lending,(312) 555-4700,https://www.centrallending.com,222 W Adams St,Chicago,IL,60606,SBA 7(a),50000,5000000,IL,Commercial lending
+Delta Funding Group,(312) 555-4800,https://www.deltafunding.com,175 W Jackson Blvd,Chicago,IL,60604,SBA 7(a),50000,5000000,IL,Business loans broker
+Eclipse Business Finance,(312) 555-4900,https://www.eclipsebf.com,225 W Randolph St,Chicago,IL,60606,SBA 7(a),100000,5000000,IL,Commercial finance
+Forest City Funding,(312) 555-5000,https://www.forestcityfunding.com,233 S Wacker Dr,Chicago,IL,60606,Equipment,25000,1000000,IL,Equipment financing
+Gateway Business Lenders,(630) 555-5100,https://www.gatewaybiz.com,500 E 22nd St,Lombard,IL,60148,SBA 7(a),50000,5000000,IL,Business loans broker
+Horizon Business Funding,(312) 555-5200,https://www.horizonbf.com,225 W Monroe St,Chicago,IL,60606,SBA 7(a),50000,5000000,IL,Business loans broker
+Illinois Lending Solutions,(312) 555-5300,https://www.illlendingsolutions.com,425 Vantage Ct,Oak Brook,IL,60523,SBA 7(a),75000,5000000,IL,State lending specialist
+JTH Financial,(312) 555-5400,https://www.jthfinancial.com,1750 S Naperville Rd,Wheaton,IL,60189,SBA 7(a),50000,5000000,IL,Business loans broker
+Keeney Financial,(312) 555-5500,https://www.keeneyfinancial.com,111 S Wacker Dr,Chicago,IL,60606,SBA 7(a),50000,5000000,IL,Commercial lending
+Lakeside Business Capital,(312) 555-5600,https://www.lakesidebizcap.com,425 N Ave,Chicago,IL,60610,Equipment,20000,1500000,IL,Equipment financing
+Magnum Business Funding,(312) 555-5700,https://www.magnumbf.com,20 W Kinzie St,Chicago,IL,60654,SBA 7(a),50000,5000000,IL,Business loans broker
+Naperville Business Loans,(630) 555-5800,https://www.napervillebizloans.com,631 E Ogden Ave,Naperville,IL,60563,SBA 7(a),50000,5000000,IL,DuPage county specialist
+North Shore Lending,(847) 555-5900,https://www.northshorelending.com,800 Lake Cook Rd,Deerfield,IL,60015,SBA 7(a),50000,5000000,IL,Lake county specialist
+Omega Business Finance,(312) 555-6000,https://www.omegabf.com,175 W Van Buren St,Chicago,IL,60605,SBA 7(a),50000,5000000,IL,Business loans broker
+Phoenix Business Capital,(312) 555-6100,https://www.phoenixbizcap.com,222 W Hubbard St,Chicago,IL,60654,Equipment,25000,2000000,IL,Equipment financing
+Pinnacle Business Lending,(312) 555-6200,https://www.pinnaclebl.com,150 N Michigan Ave,Chicago,IL,60601,SBA 7(a),100000,5000000,IL,Business loans broker
+Prairie Business Funding,(312) 555-6300,https://www.prairiebf.com,500 W Madison St,Chicago,IL,60661,SBA 7(a),50000,5000000,IL,Commercial lending
+Quorum Business Loans,(312) 555-6400,https://www.quorumbiz.com,600 W Fulton St,Chicago,IL,60661,SBA 7(a),50000,5000000,IL,Business loans broker
+Redwood Business Capital,(312) 555-6500,https://www.redwoodcap.com,225 W Washington St,Chicago,IL,60606,Equipment,20000,1000000,IL,Equipment financing
+Southwest Business Funding,(312) 555-6600,https://www.southwestbf.com,4700 S Pulaski Rd,Chicago,IL,60632,SBA 7(a),50000,5000000,IL,South side Chicago specialist
+Stellar Business Loans,(312) 555-6700,https://www.stellarbizloans.com,401 N Michigan Ave,Chicago,IL,60611,SBA 7(a),75000,5000000,IL,Business loans broker
+Titanium Financial,(312) 555-6800,https://www.titaniumfinancial.com,1 N LaSalle St,Chicago,IL,60602,SBA 7(a),100000,5000000,IL,Commercial lending
+Unity Business Capital,(312) 555-6900,https://www.unitybizcap.com,225 W Randolph St,Chicago,IL,60606,SBA 7(a),50000,5000000,IL,Business loans broker
+Velocity Business Funding,(312) 555-7000,https://www.velocitybf.com,200 E Randolph St,Chicago,IL,60601,Equipment,30000,2000000,IL,Equipment financing
+West Loop Business Loans,(312) 555-7100,https://www.westloopbiz.com,1100 W Carroll Ave,Chicago,IL,60607,SBA 7(a),50000,5000000,IL,West loop specialist
+Windy City Business Capital,(312) 555-7200,https://www.windycitybiz.com,333 N Michigan Ave,Chicago,IL,60601,SBA 7(a),50000,5000000,IL,Chicago city specialist
+Zion Business Funding,(312) 555-7300,https://www.zionbiz.com,225 W Monroe St,Chicago,IL,60606,SBA 7(a),50000,5000000,IL,Business loans broker
+Access Business Finance,(312) 555-7400,https://www.accessbf.com,111 S Wacker Dr,Chicago,IL,60606,Invoice Factoring,20000,2000000,IL,Factoring services
+Advantage Lending Group,(312) 555-7500,https://www.advantagelending.com,353 N Clark St,Chicago,IL,60654,SBA 7(a),50000,5000000,IL,Business loans broker
+Beacon Business Capital,(312) 555-7600,https://www.beaconbizcap.com,175 W Jackson Blvd,Chicago,IL,60604,SBA 7(a),50000,5000000,IL,Commercial lending
+Charter Business Loans,(312) 555-7700,https://www.charterbiz.com,225 W Randolph St,Chicago,IL,60606,SBA 7(a),50000,5000000,IL,Business loans broker
+Choice Business Funding,(312) 555-7800,https://www.choicebf.com,300 W Adams St,Chicago,IL,60606,Equipment,25000,1500000,IL,Equipment financing

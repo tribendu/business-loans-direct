@@ -1,0 +1,97 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import Hero from '../components/Hero.astro';
+import FAQ from '../components/FAQ.astro';
+
+const title = 'Business Loans Houston | SBA Loans & Financing - (832) 555-0100';
+const description = 'Business loans in Houston, TX. SBA 7(a) & 504 loans, lines of credit, equipment financing. Local lenders, fast approval. Call (832) 555-0100 for Houston business financing.';
+
+const breadcrumbItems = [
+  { label: 'Home', href: '/' },
+  { label: 'Houston, TX' },
+];
+
+const houstonFAQs = [
+  {
+    question: 'Where can I get a business loan in Houston?',
+    answer: 'Houston has numerous SBA-approved lenders including Houston Federal Credit Union, Plains State Bank, Amegy Bank, and Veritex Community Bank. Business Loans Direct connects you with local Houston lenders who understand the energy, healthcare, and manufacturing sectors that drive the Houston economy.',
+  },
+  {
+    question: 'What are SBA loan rates in Houston?',
+    answer: 'Houston SBA loan rates follow national SBA guidelines: 7(a) loans range from Prime + 2.25% to Prime + 4.75% for loans over $50K, translating to approximately 9.5% to 13.5% APR in 2024. Local Houston SBA Preferred Lenders may offer competitive rates within these ranges.',
+  },
+  {
+    question: 'How do I qualify for a business loan in Houston?',
+    answer: 'To qualify for a business loan in Houston, you typically need: 680+ credit score, 2+ years in business, $100K+ annual revenue, and ability to demonstrate repayment capacity. Houston lenders also consider local market conditions and may have specific requirements for energy sector businesses.',
+  },
+];
+
+const houstonSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'LocalBusiness',
+  name: 'Business Loans Direct - Houston',
+  description: 'Business loan brokerage serving Houston, TX',
+  url: 'https://businessloansdirect.com/houston/',
+  telephone: '+1-832-555-0100',
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Houston',
+    addressRegion: 'TX',
+    addressCountry: 'US',
+  },
+  areaServed: {
+    '@type': 'City',
+    name: 'Houston',
+  },
+};
+---
+
+<BaseLayout title={title} description={description} structuredData={houstonSchema}>
+  <Header />
+  <main>
+    <Breadcrumb items={breadcrumbItems} />
+    
+    <Hero
+      subtitle="Houston Business Financing"
+      title="Business Loans in Houston, TX"
+      description="Connect with Houston's top SBA lenders and financing specialists. Local expertise for energy, healthcare, manufacturing, and tech businesses."
+      primaryCTA={{ label: 'Call (832) 555-0100', href: 'tel:+18325550100' }}
+      secondaryCTA={{ label: 'Compare Loan Options', href: '#loan-types' }}
+      variant="dark"
+    />
+
+    <section class="section">
+      <div class="container">
+        <div class="text-center mb-16 animate-on-scroll">
+          <h2 class="text-4xl font-bold mb-6">Houston Business Loan Specialists</h2>
+          <p class="text-lg text-gray-700 max-w-3xl mx-auto">
+            Houston's diverse economy requires specialized lending solutions. We work with local lenders 
+            who understand the unique needs of energy companies, healthcare providers, manufacturers, 
+            and emerging tech startups in the Houston market.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="card p-6 animate-on-scroll">
+            <h3 class="text-xl font-bold mb-3">SBA Loans</h3>
+            <p class="text-gray-600">7(a) and 504 loans for Houston businesses up to $20M.</p>
+          </div>
+          <div class="card p-6 animate-on-scroll stagger-1">
+            <h3 class="text-xl font-bold mb-3">Lines of Credit</h3>
+            <p class="text-gray-600">Flexible working capital for Houston's seasonal businesses.</p>
+          </div>
+          <div class="card p-6 animate-on-scroll stagger-2">
+            <h3 class="text-xl font-bold mb-3">Equipment Financing</h3>
+            <p class="text-gray-600">Equipment loans for energy and manufacturing sectors.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <FAQ title="Houston Business Loan FAQ" items={houstonFAQs} />
+  </main>
+  <Footer />
+</BaseLayout>

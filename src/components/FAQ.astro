@@ -1,0 +1,113 @@
+---
+interface FAQItem {
+  question: string;
+  answer: string;
+}
+
+interface Props {
+  title: string;
+  description?: string;
+  items: FAQItem[];
+  class?: string;
+}
+
+const { title, description, items, class: className = '' } = Astro.props;
+
+// Generate FAQ schema for AEO
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: items.map((item) => ({
+    '@type': 'Question',
+    name: item.question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: item.answer,
+    },
+  })),
+};
+---
+
+<section class={`section ${className}`}>
+  <div class="container container-narrow">
+    <div class="text-center mb-16 animate-on-scroll">
+      <span class="text-gold-500 text-sm font-semibold uppercase tracking-widest mb-4 block">Common Questions</span>
+      <h2 class="text-4xl lg:text-5xl font-bold mb-6">{title}</h2>
+      {description && <p class="text-lg text-gray-700 max-w-2xl mx-auto">{description}</p>}
+    </div>
+
+    <div class="space-y-4" itemscope itemtype="https://schema.org/FAQPage">
+      {items.map((item, index) => (
+        <div 
+          class="faq-item animate-on-scroll"
+          style={`animation-delay: ${index * 0.1}s`}
+          itemscope 
+          itemprop="mainEntity" 
+          itemtype="https://schema.org/Question"
+        >
+          <details class="group bg-white rounded-lg border border-cream-300 overflow-hidden transition-all duration-300 hover:shadow-md">
+            <summary 
+              class="flex items-center justify-between p-6 cursor-pointer list-none select-none"
+              itemprop="name"
+            >
+              <h3 class="text-lg font-semibold text-navy-900 pr-4 text-balance">
+                {item.question}
+              </h3>
+              <span class="flex-shrink-0 w-8 h-8 rounded-full bg-cream-100 flex items-center justify-center transition-transform duration-300 group-open:rotate-45">
+                <svg class="w-5 h-5 text-navy-900" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+                </svg>
+              </span>
+            </summary>
+            <div 
+              class="px-6 pb-6 text-gray-700 leading-relaxed"
+              itemscope 
+              itemprop="acceptedAnswer" 
+              itemtype="https://schema.org/Answer"
+            >
+              <div itemprop="text" set:html={item.answer} />
+            </div>
+          </details>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<!-- FAQ Schema for AEO -->
+<script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+
+<style>
+  /* Custom details/summary styling */
+  details > summary::-webkit-details-marker {
+    display: none;
+  }
+  
+  details > summary {
+    list-style: none;
+  }
+  
+  details[open] summary ~ * {
+    animation: faqOpen 0.3s ease-out;
+  }
+  
+  @keyframes faqOpen {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  details[open] summary span {
+    background-color: var(--color-gold-500);
+    color: var(--color-navy-900);
+  }
+  
+  details summary:hover {
+    background-color: var(--color-cream-100);
+  }
+</style>

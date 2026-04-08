@@ -1,0 +1,106 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import Hero from '../components/Hero.astro';
+import FAQ from '../components/FAQ.astro';
+
+const title = 'Business Loans Direct | Compare SBA, Lines of Credit & Equipment Financing';
+const description = 'Compare business loans from trusted lenders. SBA 7(a) & 504 loans, business lines of credit, equipment financing & more. Fast approval, competitive rates.';
+
+const heroStats = [
+  { label: 'Lenders in Network', value: '500+' },
+  { label: 'Businesses Funded', value: '10K+' },
+  { label: 'Loan Amounts', value: '$10B+' },
+  { label: 'Success Rate', value: '94%' },
+];
+
+const homeFAQs = [
+  {
+    question: 'What is the easiest business loan to get approved for?',
+    answer: 'The easiest business loans to get approved for are typically merchant cash advances and invoice factoring. These options focus on your business revenue and accounts receivable rather than credit score or time in business.',
+  },
+  {
+    question: 'How do I qualify for an SBA loan?',
+    answer: 'To qualify for an SBA loan, you typically need: (1) Good personal credit (680+), (2) 2+ years in business, (3) Annual revenue of $100,000+, (4) No recent bankruptcies.',
+  },
+  {
+    question: 'What credit score is needed for a business loan?',
+    answer: 'Credit score requirements vary: SBA loans typically require 680+, traditional bank loans need 700+, online term loans accept 600+, equipment financing works with 620+.',
+  },
+  {
+    question: 'How long does it take to get a business loan?',
+    answer: 'Funding timelines vary: Merchant cash advances in 24-72 hours, equipment financing in 3-7 days, business lines of credit in 1-2 weeks, SBA loans in 60-90 days.',
+  },
+];
+
+const texasCities = [
+  { name: 'Houston', href: '/houston/' },
+  { name: 'Dallas', href: '/dallas/' },
+  { name: 'Austin', href: '/austin/' },
+  { name: 'San Antonio', href: '/san-antonio/' },
+];
+
+const homepageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'Business Loans Direct',
+  description: description,
+};
+---
+
+<BaseLayout title={title} description={description} structuredData={homepageSchema}>
+  <Header />
+  <main>
+    <Hero
+      subtitle="Business Financing Made Simple"
+      title="Find the Right Business Loan in Minutes"
+      description="Compare SBA loans, lines of credit, and equipment financing from 500+ trusted lenders."
+      primaryCTA={{ label: 'Compare Loan Options', href: '/sba-loans/' }}
+      secondaryCTA={{ label: 'How It Works', href: '/how-it-works/' }}
+      stats={heroStats}
+    />
+
+    <section class="section">
+      <div class="container">
+        <div class="text-center mb-16 animate-on-scroll">
+          <h2 class="text-4xl lg:text-5xl font-bold mb-6">Business Loans for Every Need</h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="card p-8 animate-on-scroll">
+            <h3 class="text-xl font-bold text-navy-900 mb-3">SBA 7(a) Loans</h3>
+            <p class="text-gray-600">Up to $5M for working capital, equipment, and real estate.</p>
+          </div>
+          <div class="card p-8 animate-on-scroll">
+            <h3 class="text-xl font-bold text-navy-900 mb-3">Business Line of Credit</h3>
+            <p class="text-gray-600">Flexible access to funds when you need them.</p>
+          </div>
+          <div class="card p-8 animate-on-scroll">
+            <h3 class="text-xl font-bold text-navy-900 mb-3">Equipment Financing</h3>
+            <p class="text-gray-600">Purchase or lease equipment with favorable terms.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-navy-900">
+      <div class="container">
+        <div class="text-center mb-16 animate-on-scroll">
+          <h2 class="text-4xl font-bold mb-6 text-cream-100">Business Loans in Texas</h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          {texasCities.map((city) => (
+            <a href={city.href} class="block p-6 bg-navy-800 rounded-lg text-cream-100 hover:bg-navy-700 transition-colors">
+              {city.name}
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <FAQ title="Business Loan FAQ" items={homeFAQs} />
+  </main>
+  <Footer />
+</BaseLayout>

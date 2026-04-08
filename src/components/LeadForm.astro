@@ -1,0 +1,71 @@
+---
+interface Props {
+  phone: string;
+}
+
+const { phone } = Astro.props;
+---
+
+<section style="padding: 4rem 0; background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);">
+  <div style="max-width: 600px; margin: 0 auto; padding: 0 1.5rem;">
+    <h2 style="font-size: 1.75rem; font-weight: 700; text-align: center; margin-bottom: 2rem;">
+      Get Matched to a Lender in 30 Seconds
+    </h2>
+    
+    <form style="background: white; padding: 2rem; border-radius: 1rem; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+      <div style="margin-bottom: 1rem;">
+        <label style="display: block; font-weight: 500; margin-bottom: 0.5rem; font-size: 0.875rem;">
+          Business Name
+        </label>
+        <input type="text" placeholder="Your Business Name" style="width: 100%; padding: 0.75rem; border: 1px solid #e2e8f0; border-radius: 0.5rem; font-size: 1rem;">
+      </div>
+      
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem;">
+        <div>
+          <label style="display: block; font-weight: 500; margin-bottom: 0.5rem; font-size: 0.875rem;">Contact Name</label>
+          <input type="text" placeholder="Your Name" style="width: 100%; padding: 0.75rem; border: 1px solid #e2e8f0; border-radius: 0.5rem; font-size: 1rem;">
+        </div>
+        <div>
+          <label style="display: block; font-weight: 500; margin-bottom: 0.5rem; font-size: 0.875rem;">Phone</label>
+          <input type="tel" placeholder="(555) 123-4567" style="width: 100%; padding: 0.75rem; border: 1px solid #e2e8f0; border-radius: 0.5rem; font-size: 1rem;">
+        </div>
+      </div>
+      
+      <div style="margin-bottom: 1rem;">
+        <label style="display: block; font-weight: 500; margin-bottom: 0.5rem; font-size: 0.875rem;">
+          Loan Type Needed
+        </label>
+        <select style="width: 100%; padding: 0.75rem; border: 1px solid #e2e8f0; border-radius: 0.5rem; font-size: 1rem; background: white;">
+          <option>Select loan type</option>
+          <option>SBA 7(a) Loan ($50K - $5M)</option>
+          <option>Commercial Loan ($25K - $10M)</option>
+          <option>Business Line of Credit ($10K - $1M)</option>
+          <option>Equipment Financing ($10K - $500K)</option>
+          <option>Other/Not Sure</option>
+        </select>
+      </div>
+      
+      <div style="margin-bottom: 1.5rem;">
+        <label style="display: block; font-weight: 500; margin-bottom: 0.5rem; font-size: 0.875rem;">
+          How Much Do You Need?
+        </label>
+        <select style="width: 100%; padding: 0.75rem; border: 1px solid #e2e8f0; border-radius: 0.5rem; font-size: 1rem; background: white;">
+          <option>Select amount</option>
+          <option>Under $50,000</option>
+          <option>$50,000 - $250,000</option>
+          <option>$250,000 - $500,000</option>
+          <option>$500,000 - $1M</option>
+          <option>Over $1M</option>
+        </select>
+      </div>
+      
+      <button type="submit" style="width: 100%; background: #2563eb; color: white; padding: 1rem; border: none; border-radius: 0.5rem; font-size: 1.125rem; font-weight: 600; cursor: pointer;">
+        Get Matched Now →
+      </button>
+      
+      <p style="text-align: center; font-size: 0.75rem; color: #64748b; margin-top: 1rem;">
+        Or call {phone} to connect directly with a lender.
+      </p>
+    </form>
+  </div>
+</section>

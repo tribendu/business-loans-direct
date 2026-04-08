@@ -1,0 +1,102 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import Hero from '../../components/Hero.astro';
+import FAQ from '../../components/FAQ.astro';
+
+const title = 'SBA Loans | 7(a) & 504 Loan Programs - Business Loans Direct';
+const description = 'Compare SBA 7(a) and 504 loans from preferred lenders. Up to $5M for 7(a), $20M for 504. Rates from prime + 2.75%. Fast pre-approval. Apply online or call (800) 555-1234.';
+
+const breadcrumbItems = [
+  { label: 'Home', href: '/' },
+  { label: 'SBA Loans' },
+];
+
+const sbaFAQs = [
+  {
+    question: 'What is an SBA loan and how does it work?',
+    answer: 'An SBA loan is a business loan partially guaranteed by the U.S. Small Business Administration. The SBA does not lend money directly. Instead, they work with approved lenders to reduce the lender risk. If the borrower defaults, the SBA pays the lender a guaranteed portion of the loan (typically 75-85%). This government backing allows lenders to offer lower interest rates, longer repayment terms, and lower down payments than conventional business loans.',
+  },
+  {
+    question: 'What are SBA loan rates?',
+    answer: 'SBA 7(a) loan rates are pegged to the prime rate and vary by loan amount. For loans $50K+: Prime + 2.25% to 4.75%. For loans $25K-$50K: Prime + 3.25% to 6.25%. For loans under $25K: Prime + 4.25% to 8.25%. As of 2024, this translates to approximately 9.5% to 13.5% APR. SBA 504 loans have fixed rates typically ranging from 5.5% to 7%.',
+  },
+  {
+    question: 'How long does it take to get an SBA loan?',
+    answer: 'SBA Express loans can be approved in as little as 36 hours and funded within 30 days. Standard SBA 7(a) loans typically take 60-90 days from application to funding. SBA 504 loans usually take 60-90 days as well, though complex projects may take longer.',
+  },
+  {
+    question: 'What credit score is needed for an SBA loan?',
+    answer: 'Most SBA lenders require a minimum personal credit score of 680, though some may accept scores as low as 650 with strong compensating factors. Scores above 700 significantly improve your chances and may qualify you for better terms.',
+  },
+  {
+    question: 'Can I get an SBA loan to buy a business?',
+    answer: 'Yes, SBA 7(a) loans are commonly used for business acquisitions. Key requirements include: 10-15% down payment, business must be profitable, business valuation must support the purchase price, buyer must have relevant industry experience, and good personal credit (680+ typically required).',
+  },
+  {
+    question: 'How much down payment is required?',
+    answer: 'SBA 7(a) loans typically require 10-15% down payment for business acquisitions and real estate purchases. SBA 504 loans require a minimum 10% down payment. Startups or businesses less than 2 years old may need to contribute 15-20% equity.',
+  },
+];
+
+const sbaSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FinancialProduct',
+  name: 'SBA Loan',
+  description: 'Small Business Administration guaranteed business loans',
+};
+---
+
+<BaseLayout title={title} description={description} structuredData={sbaSchema}>
+  <Header />
+  <main>
+    <Breadcrumb items={breadcrumbItems} />
+    
+    <Hero
+      subtitle="Government-Backed Financing"
+      title="SBA Loans: The Gold Standard in Business Financing"
+      description="Get competitive rates, longer terms, and lower down payments with SBA 7(a) and 504 loans. Access $25,000 to $20 million in funding."
+      primaryCTA={{ label: 'Get Pre-Qualified', href: '#contact' }}
+      secondaryCTA={{ label: 'Compare Options', href: '#comparison' }}
+      variant="dark"
+    />
+
+    <section id="comparison" class="section">
+      <div class="container">
+        <div class="text-center mb-16 animate-on-scroll">
+          <span class="text-gold-500 text-sm font-semibold uppercase tracking-widest mb-4 block">Compare Programs</span>
+          <h2 class="text-4xl lg:text-5xl font-bold mb-6">Which SBA Loan Is Right for You?</h2>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-8">
+          <div class="card p-8 animate-on-scroll">
+            <h3 class="text-2xl font-bold text-navy-900 mb-4">SBA 7(a) Loan</h3>
+            <p class="text-gray-600 mb-6">The most popular SBA program for general business purposes including working capital, equipment, and real estate.</p>
+            <ul class="space-y-2 text-sm">
+              <li><strong>Amount:</strong> $25K - $5M</li>
+              <li><strong>Rate:</strong> Prime + 2.25% - 4.75%</li>
+              <li><strong>Term:</strong> 10-25 years</li>
+              <li><strong>Down Payment:</strong> 10-15%</li>
+            </ul>
+          </div>
+
+          <div class="card p-8 animate-on-scroll stagger-2">
+            <h3 class="text-2xl font-bold text-navy-900 mb-4">SBA 504 Loan</h3>
+            <p class="text-gray-600 mb-6">Fixed-rate financing for major fixed assets like commercial real estate and heavy equipment.</p>
+            <ul class="space-y-2 text-sm">
+              <li><strong>Amount:</strong> $125K - $20M</li>
+              <li><strong>Rate:</strong> Fixed 5.5% - 7%</li>
+              <li><strong>Term:</strong> 10-25 years</li>
+              <li><strong>Down Payment:</strong> 10% minimum</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <FAQ title="SBA Loan FAQ" items={sbaFAQs} />
+  </main>
+  <Footer />
+</BaseLayout>

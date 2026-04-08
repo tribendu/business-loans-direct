@@ -1,0 +1,124 @@
+---
+interface LoanType {
+  title: string;
+  description: string;
+  amountRange: string;
+  termRange: string;
+  bestFor: string[];
+  href: string;
+  featured?: boolean;
+}
+
+interface Props {
+  title?: string;
+  subtitle?: string;
+  description?: string;
+  loans: LoanType[];
+}
+
+const { title, subtitle, description, loans } = Astro.props;
+---
+
+<section class="section bg-cream-200">
+  <div class="container">
+    {/* Header */}
+    <div class="text-center mb-16 max-w-3xl mx-auto animate-on-scroll">
+      {subtitle && (
+        <span class="text-gold-500 text-sm font-semibold uppercase tracking-widest mb-4 block">
+          {subtitle}
+        </span>
+      )}
+      {title && <h2 class="text-4xl lg:text-5xl font-bold mb-6">{title}</h2>}
+      {description && <p class="text-lg text-gray-700">{description}</p>}
+    </div>
+
+    {/* Loan Cards Grid */}
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      {loans.map((loan, index) => (
+        <article 
+          class={`animate-on-scroll ${loan.featured ? 'md:col-span-2 lg:col-span-1' : ''}`}
+          style={`animation-delay: ${index * 0.1}s`}
+        >
+          <a 
+            href={loan.href}
+            class="card group block h-full hover:border-gold-400 transition-all duration-300"
+          >
+            {/* Card Header */}
+            <div class="card-header">
+              <div class="flex items-start justify-between mb-4">
+                <h3 class="text-2xl font-bold text-navy-900 group-hover:text-gold-600 transition-colors">
+                  {loan.title}
+                </h3>
+                {loan.featured && (
+                  <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-gold-100 text-gold-700">
+                    Popular
+                  </span>
+                )}
+              </div>
+              <p class="text-gray-600 leading-relaxed">{loan.description}</p>
+            </div>
+
+            {/* Card Body */}
+            <div class="card-body">
+              {/* Loan Details */}
+              <div class="space-y-4 mb-6">
+                <div class="flex items-center justify-between py-3 border-b border-cream-300">
+                  <span class="text-sm text-gray-500 font-medium">Loan Amount</span>
+                  <span class="text-navy-900 font-semibold font-mono">{loan.amountRange}</span>
+                </div>
+                <div class="flex items-center justify-between py-3 border-b border-cream-300">
+                  <span class="text-sm text-gray-500 font-medium">Term Length</span>
+                  <span class="text-navy-900 font-semibold font-mono">{loan.termRange}</span>
+                </div>
+              </div>
+
+              {/* Best For Tags */}
+              <div>
+                <span class="text-xs text-gray-500 font-medium uppercase tracking-wider mb-3 block">Best For</span>
+                <div class="flex flex-wrap gap-2">
+                  {loan.bestFor.map((tag) => (
+                    <span class="inline-flex items-center px-3 py-1.5 rounded-md bg-navy-50 text-navy-700 text-sm font-medium">
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </div>
+
+            {/* Card Footer */}
+            <div class="card-footer">
+              <span class="btn btn-secondary w-full group-hover:bg-navy-900 group-hover:text-cream-100">
+                Learn More
+                <svg 
+                  class="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" 
+                  fill="none" 
+                  viewBox="0 0 24 24" 
+                  stroke="currentColor"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                </svg>
+              </span>
+            </div>
+          </a>
+        </article>
+      ))}
+    </div>
+
+    {/* CTA */}
+    <div class="text-center mt-12 animate-on-scroll">
+      <p class="text-gray-600 mb-4">Not sure which loan is right for you?</p>
+      <a href="tel:+18005551234" class="btn btn-accent" data-location="loan-types">
+        <svg class="w-5 h-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+        </svg>
+        Talk to a Loan Specialist
+      </a>
+    </div>
+  </div>
+</section>
+
+<style>
+  .bg-gold-100 { background-color: #fef9e7; }
+  .text-gold-700 { color: #8b6914; }
+  .bg-navy-50 { background-color: #f1f4f8; }
+</style>

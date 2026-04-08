@@ -1,0 +1,21 @@
+{
+  "name": "business-loans-broker",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Business loans broker directory - SEO optimized lead generation",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "deploy": "wrangler pages deploy dist"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.2.1",
+    "astro": "^5.1.0",
+    "astro-seo": "^0.8.4"
+  },
+  "devDependencies": {
+    "wrangler": "^3.99.0"
+  }
+}
